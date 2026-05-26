@@ -1,0 +1,43 @@
+.form-container {
+  width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  background: #f4f4f4;
+  border-radius: 10px;
+}
+
+.form-title {
+  text-align: center;
+}
+
+.profile-image {
+  margin: auto;
+}
+
+.form-input {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.form-button {
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.form-button:hover {
+  background: orange;
+}
+
+.contact-link {
+  text-align: center;
+  text-decoration: none;
+  color: blue;
+}

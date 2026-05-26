@@ -1,0 +1,44 @@
+.contact-list-container {
+  width: 500px;
+  margin: 40px auto;
+}
+
+.contact-list-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.contact-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  background: #f4f4f4;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.contact-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-name {
+  color: black;
+  margin-bottom: 10px;
+}
+
+.contact-info {
+  margin: 5px 0;
+}
+
+.contact-line {
+  margin-top: 15px;
+}
