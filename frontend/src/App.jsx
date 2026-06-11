@@ -1,26 +1,25 @@
 import { Routes, Route } from "react-router-dom";
-import ContactForm from "./pages/ContactForm";
+
+import Layout from "./layout/Layout";
 import ContactList from "./pages/ContactList";
-import Navbar from "./components/Navbar";
+import ContactForm from "./pages/ContactForm";
+import Groups from "./pages/Groups";
 
 function App() {
-
   return (
+    <Routes>
 
-    <div>
+      {/* Layout GLOBAL */}
+      <Route path="/" element={<Layout />}>
 
-      <Navbar />
+        <Route index element={<ContactList />} />
+        <Route path="contacts" element={<ContactList />} />
+        <Route path="add-contact" element={<ContactForm />} />
+        <Route path="groups" element={<Groups />} />
 
-      <Routes>
+      </Route>
 
-        <Route path="/" element={<ContactForm />} />
-
-        <Route path="/contacts" element={<ContactList />} />
-
-      </Routes>
-
-    </div>
-
+    </Routes>
   );
 }
 

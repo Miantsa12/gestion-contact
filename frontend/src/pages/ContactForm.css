@@ -1,43 +1,80 @@
 .form-container {
-  width: 400px;
+  max-width: 450px;
   margin: 40px auto;
-  padding: 20px;
+
+  padding: 30px;
+
+  background: #ffffff;
+  border-radius: 12px;
+
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
 
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: 15px;
-
-  background: #f4f4f4;
-  border-radius: 10px;
 }
 
+/* TITRE */
 .form-title {
-  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
 }
 
+/* IMAGE PROFILE */
 .profile-image {
-  margin: auto;
+  border-radius: 50%;
+  border: 2px solid #e5e7eb;
 }
 
+/* INPUTS */
 .form-input {
-  padding: 10px;
-  font-size: 16px;
+  width: 100%;
+  padding: 12px 14px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+
+  font-size: 15px;
+
+  outline: none;
+
+  transition: 0.2s ease;
 }
 
+/* focus style */
+.form-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* BUTTON */
 .form-button {
+  width: 100%;
+
   padding: 12px;
-  background: black;
+
+  background: #2563eb;
   color: white;
+
   border: none;
+  border-radius: 8px;
+
+  font-size: 16px;
+  font-weight: 500;
+
   cursor: pointer;
+
+  transition: 0.2s ease;
 }
 
+/* hover */
 .form-button:hover {
-  background: orange;
+  background: #1d4ed8;
 }
 
-.contact-link {
-  text-align: center;
-  text-decoration: none;
-  color: blue;
+/* active click */
+.form-button:active {
+  transform: scale(0.98);
 }

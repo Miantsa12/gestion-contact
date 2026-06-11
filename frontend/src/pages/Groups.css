@@ -1,0 +1,190 @@
+.groups-container {
+  width: 100%;
+  padding: 10px;
+}
+
+/* TITLE */
+.groups-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 28px;
+  font-weight: bold;
+
+  color: #1d4ed8;
+
+  margin-bottom: 20px;
+}
+
+/* FORM */
+.group-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.group-form input {
+  flex: 1;
+  padding: 12px;
+
+  border: 1px solid #ccc;
+  border-radius: 8px;
+
+  outline: none;
+}
+
+.group-form input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.15);
+}
+
+.btn-add {
+  background: #2563eb;
+  color: white;
+
+  border: none;
+  padding: 12px 15px;
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+
+.btn-add:hover {
+  background: #1d4ed8;
+}
+
+/* CARD */
+.group-card {
+  background: white;
+
+  padding: 15px;
+  margin-bottom: 12px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* GROUP NAME */
+.group-name {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* MEMBERS */
+.members {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.member-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: #e0f2fe;
+
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.member {
+  color: #1d4ed8;
+}
+
+/* MEMBER ACTIONS */
+.member-actions {
+  display: flex;
+  gap: 5px;
+}
+
+.btn-edit-small,
+.btn-delete-small {
+  border: none;
+  padding: 3px 6px;
+
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-edit-small {
+  background: #2563eb;
+  color: white;
+}
+
+.btn-delete-small {
+  background: #ef4444;
+  color: white;
+}
+
+/* ADD MEMBER */
+.add-member-box {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.add-member-box input {
+  flex: 1;
+  padding: 8px;
+
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.btn-member {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  background: #10b981;
+  color: white;
+
+  border: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+
+  cursor: pointer;
+}
+
+.btn-member:hover {
+  background: #059669;
+}
+
+/* GROUP ACTIONS */
+.group-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn-edit {
+  background: #2563eb;
+  color: white;
+
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+
+.btn-delete {
+  background: #ef4444;
+  color: white;
+
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+
+/* EMPTY */
+.empty {
+  text-align: center;
+  color: gray;
+}
